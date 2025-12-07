@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sweet Jane &#8211; Delightful Cake Shop</title>
+    <!--font awesome cdn-->
+    <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+    />
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+            href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+            rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap" rel="stylesheet">
+    <!--bootstrap-->
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+    />
+    <!--css and responisve files-->
+    <link rel="stylesheet" href="./assets/css/responsive.css" />
+    <link rel="stylesheet" href="./assets/css/main.css" />
+    <link rel="icon" href="./assets/images/icon.png">
+</head>
+<body class="home">
+<!--السيكشن الي بحتوي على اللوجو والcall us و الايكونز-->
+<section class="top_header pt-3 pb-4">
+    <div class="container">
+        <div class="top_header_contents d-flex justify-content-between">
+            <button class="callUs py-1 px-4 border-0 text-uppercase">
+                <a class="text-decoration-none text-white" href="tel:38245678">call us 38245678</a>
+            </button>
+            <div class="social d-flex align-items-center gap-3">
+                <a href="https://www.facebook.com/Elated-Themes-1889004714470831/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-facebook-f" style="color: #c5a645"></i></a>
+                <a href="https://twitter.com/ElatedThemes?lang=en" target="_blank" class="text-decoration-none"><i class="fa-brands fa-twitter" style="color: #c5a645"></i></a>
+                <a href="https://www.instagram.com/elatedthemes/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-instagram" style="color: #c5a645"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--navbar from bootstrap with some edits-->
+<header>
+    <nav class="navbar navbar-expand-lg bg-black text-uppercase p-0">
+        <div class="container">
+            <img
+                    src="./assets/images/HomePage/topHeader/logo.webp"
+                    alt="Sweet Jane logo in elegant gold handwritten style"
+            />
+            <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+            >
+                <i class="fa-solid fa-bars fa-lg" style="color: #c5a645"></i>
+            </button>
+            <div
+                    class="collapse navbar-collapse justify-content-center"
+                    id="navbarNav"
+            >
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item">
+                        <a
+                                class="nav-link active text_primaryColor"
+                                aria-current="page"
+                                href="home.html"
+                        >Home</a
+                        >
+                    </li>
+                    <li class="nav-item">
+                        <a
+                                class="nav-link active text-white"
+                                aria-current="page"
+                                href="./contactUs.html"
+                                target="_blank"
+                        >Contact Us</a
+                        >
+                    </li>
+                    <li class="nav-item">
+                        <a
+                                class="nav-link active text-white"
+                                aria-current="page"
+                                href="./index.html"
+                                target="_blank"
+                        >Register</a
+                        >
+                    </li>
+                    <li class="nav-item">
+                        <a
+                                class="nav-link active text-white"
+                                aria-current="page"
+                                href="./login.html"
+                                target="_blank"
+                        >Log in</a
+                        >
+                    </li>
+                </ul>
+            </div>
+            <div class="cart_shopping_icon position-relative">
+                <i
+                        class="fa-solid fa-cart-shopping fa-lg"
+                        style="color: #c5a645"
+                ></i>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!--بوتستراب كاروسيل متحرك تلقائي -->
+<section class="hero pt-4">
+    <div class="container">
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./assets/images/HomePage/Hero/cake1.webp" class="d-block m-auto" alt="A glossy chocolate-frosted cake topped with fresh raspberries, displayed on a silver cake stand against a dark background" />
+                    <div class="carousel-caption d-none d-md-block position-absolute text-start">
+                        <h1 class="fw-normal slide_in_from_left">Pure Artistry,<br/>Always Fresh</h1>
+                        <button type="button" class="border-0 py-3 px-5 mt-3 text-white slide_in_from_right">ORDER NOW</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/images/HomePage/Hero/cake2.webp" class="d-block m-auto" alt="A creamy cheesecake with a caramel drizzle, with one slice cut and placed slightly forward on a dark wooden surface." />
+                    <div class="carousel-caption d-none d-md-block position-absolute text-start">
+                        <h2 class="fw-normal slide_in_from_left">Let’s Taste<br/>Perfection</h2>
+                        <button type="button" class="border-0 py-3 px-5 mt-3 text-white slide_in_from_right">ORDER NOW</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/images/HomePage/Hero/cake3.webp" class="d-block m-auto" alt="A person in a dark chef’s coat placing small meringues and berries onto a textured lavender-colored cake on a blue table." />
+                    <div class="carousel-caption d-none d-md-block position-absolute text-start">
+                        <h2 class="fw-normal slide_in_from_left">Unmistakably<br/>Sweet Jane</h2>
+                        <button type="button" class="border-0 py-3 px-5 mt-3 text-white slide_in_from_right">ORDER NOW</button>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!--section3-->
+<section class="about-Design">
+    <div class="container">
+        <div class="row">
+            <div class="Modern-Design col-lg-4 col-sm-12 pr-lg-3">
+                <h3>Modern & Contemporary Cake Design</h3>
+
+            </div>
+            <div class="design-description col-lg-8 col-sm-12">
+                <p>Soufflé caramels sweet roll powder jelly-o cake apple pie danish liquorice
+                    marshmallow. Halvah tart topping lemon drops icing cookie cheesecake croissant. Cookie muffin
+                    chocolate apple pie. Chocolate bar carrot cake ice cream caramels. Lollipop cupcake cookie.</p>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--section 4 //cards-->
+<section class="product-cards p-5">
+    <div class="container">
+        <div class="row pb-3"> <!--first 4 cards-->
+            <div class="card  col-lg-3  col-md-6 col-sm-12 text-center bg-black" ">
+            <img src="./assets/images/HomePage/ProductsSection/shop-img-22.webp" class="card-img-top"
+                 alt="Slice of creamy cheesecake with caramel drizzle on a biscuit crust">
+            <div class="card-body">
+                <h5 class="card-title fs-3 ">Caramel Explosion</h5>
+                <span class="text-white">$11.00</span>
+            </div>
+        </div>
+
+        <div class="card col-lg-3  col-md-6 col-sm-12  text-center bg-black">
+            <img src="./assets/images/HomePage/ProductsSection/shop-img-23.webp" class="card-img-top"
+                 alt="Dark chocolate cups filled with pink berry mousse topped with small red berries">
+            <div class="card-body">
+                <h5 class="card-title  fs-3">Choco Cake</h5>
+                <span class="text-white">$29.00</span>
+            </div>
+        </div>
+
+        <div class="card  col-lg-3 col-md-6 col-sm-12  text-center bg-black" ">
+        <img src="./assets/images/HomePage/ProductsSection/shop-img-24.webp" class="card-img-top"
+             alt="White coconut mousse cake with chocolate decorations on top">
+        <div class="card-body">
+            <h5 class="card-title fs-3">Coconut Star</h5>
+            <span class="text-white">$18.00</span>
+        </div>
+    </div>
+
+
+    <div class="card  col-lg-3  col-md-6 col-sm-12 text-center bg-black" ">
+    <img src="./assets/images/HomePage/ProductsSection/shop-img-25.webp" class="card-img-top"
+         alt="Layered naked cake decorated with caramel glaze and purple flowers">
+    <div class="card-body ">
+        <h5 class="card-title fs-3">Mimosa</h5>
+        <span class="text-white">$24.00</span>
+    </div>
+    </div>
+    </div>
+
+    <div class="row"> <!--second row// 4 cards-->
+        <div class="card  col-lg-3  col-md-6 col-sm-12 text-center bg-black" ">
+        <img src="./assets/images/HomePage/ProductsSection/shop-img-26.webp" class="card-img-top"
+             alt="Box of chocolate truffles in a gold gift box">
+        <div class="card-body">
+            <h5 class="card-title fs-3 ">Sweet Suprise</h5>
+            <span class="text-white">$17.00</span>
+        </div>
+    </div>
+
+    <div class="card col-lg-3  col-md-6 col-sm-12  text-center bg-black">
+        <img src="./assets/images/HomePage/ProductsSection/shop-img-27.webp" class="card-img-top"
+             alt="Glossy pink mousse cake with berry filling in the center">
+        <div class="card-body">
+            <h5 class="card-title  fs-3">Pink Cake</h5>
+            <span class="text-white">$22.00</span>
+        </div>
+    </div>
+
+    <div class="card  col-lg-3 col-md-6 col-sm-12  text-center bg-black" ">
+    <img src="./assets/images/HomePage/ProductsSection/shop-img-28.webp" class="card-img-top"
+         alt="Lemon-flavored mousse cake with caramelized nuts at the bottom">
+    <div class="card-body">
+        <h5 class="card-title fs-3">Delightful Lemon</h5>
+        <span class="text-white">$16.00</span>
+    </div>
+    </div>
+
+
+    <div class="card  col-lg-3  col-md-6 col-sm-12 text-center bg-black" ">
+    <img src="./assets/images/HomePage/ProductsSection/shop-img-29.webp" class="card-img-top"
+         alt="Round chocolate truffles topped with nuts and cocoa powder">
+    <div class="card-body ">
+        <h5 class="card-title fs-3">Choco Passion</h5>
+        <span class="text-white">$32.00</span>
+    </div>
+    </div>
+    </div>
+
+    </div>
+</section>
+
+<!--section 5 //Follow Us-->
+<section class="follow-us-sec pt-5">
+    <div class="container">
+        <h3 class="pb-5 fs-1 ps-5">Follow Us</h3>
+        <div class="row"> <!--اول row فيه -->
+
+            <div class="working-hours p-5 col-lg-4"> <!--اول ديف -->
+                <h3>Working Hours</h3>
+                <div class="working-hours-info  d-flex flex-column">
+                    <span class="fw-light">Mon : Closed</span>
+                    <span class="fw-light">Tue – Fri : 7am – 6pm</span>
+                    <span class="fw-light">Sat : 7am – 6pm</span>
+                    <span class="fw-light">Sun : 8am – 6pm</span>
+                </div>
+            </div>
+
+            <div class="locations p-5  col-lg-4"> <!--تاني ديف -->
+                <h3>Locations</h3>
+                <div class="locations-info  d-flex flex-column">
+                        <span class="fw-light">
+                          <a class="text-decoration-none" target="_blank" href="https://www.google.com/maps/place/11+Boulevard+Montmartre,+75002+Paris,+France/@48.8715144,2.3397153,17z/data=!3m1!4b1!4m5!3m4!1s0x47e66e3e9dcfbb4b:0x2e1abb8593859a8c!8m2!3d48.8715109!4d2.341904">11 Boulevard Montmartre,</a>
+                        </span>
+                    <span class="fw-light">75002 Paris,France</span>
+                    <span class="fw-light mt-3">
+                          <a class="text-decoration-none" target="_blank" href="https://www.google.com/maps/place/27+Rue+des+Rosiers,+75004+Paris,+France/@48.8575771,2.3563118,17z/data=!3m1!4b1!4m5!3m4!1s0x47e66e02f6131657:0xde664d1fa5120080!8m2!3d48.8575736!4d2.3585005">27 Rue des Rosiers,</a>
+                        </span>
+                    <span class="fw-light">75002 Paris, France</span>
+                </div>
+            </div>
+
+            <div class="locations p-5  col-lg-4"> <!--تالت ديف -->
+                <h3>Contact</h3>
+                <div class="locations-info  d-flex flex-column">
+                    <span class="fw-light"><a class="text-decoration-none" target="_blank" href="mailto:sweetjane@example.com">sweetjane@example.com</a></span>
+                    <a href="tel:+331789234" class="text-decoration-none fw-light">+33 17 89 234</a>
+                    <span class="fw-light"><a class="text-decoration-none" target="_blank" href="mailto:sweetjane@example.com">sweetjane@example.com</a></span>
+                    <a href="tel:+336921548" class="text-decoration-none fw-light">+33 69 21 548</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="pt-5">
+        <div class="container">
+            <div class="footer_content d-flex flex-column justify-content-center align-items-center gap-4 py-5 fw-normal">
+                <img
+                        src="./assets/images/HomePage/topHeader/logo.webp"
+                        alt="Sweet Jane logo in elegant gold handwritten style"
+                />
+                <div class="social d-flex align-items-center gap-3">
+                    <a href="https://www.facebook.com/Elated-Themes-1889004714470831/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-facebook-f fs-6" style="color: #c5a645"></i></a>
+                    <a href="https://twitter.com/ElatedThemes?lang=en" target="_blank" class="text-decoration-none"><i class="fa-brands fa-twitter fs-6" style="color: #c5a645"></i></a>
+                    <a href="https://www.instagram.com/elatedthemes/" target="_blank" class="text-decoration-none"><i class="fa-brands fa-instagram fs-6" style="color: #c5a645"></i></a>
+                </div>
+                <span class="text-center">© 2019 <span class="inner_span">QODE INTERACTIVE</span> , ALL RIGHTS RESERVED • SWEET JANE •
+            <a class="text-decoration-none" target="_blank" href="https://www.google.com/maps/place/75002+Paris,+France/@48.8675641,2.3418013,17z/data=!3m1!4b1!4m5!3m4!1s0x47e66e3c954c68fd:0x1c0b82c6e1d85110!8m2!3d48.8675641!4d2.34399">75002 PARIS</a>
+             •
+             <a class="text-decoration-none" target="_blank" href="https://www.google.com/maps/place/11+Boulevard+Montmartre,+75002+Paris,+France/@48.8717048,2.3420329,17z/data=!4m13!1m7!3m6!1s0x47e66e3e9dcfbb4b:0x2e1abb8593859a8c!2s11+Boulevard+Montmartre,+75002+Paris,+France!3b1!8m2!3d48.8715109!4d2.341904!3m4!1s0x47e66e3e9dcfbb4b:0x2e1abb8593859a8c!8m2!3d48.8715109!4d2.341904">11 BOULEVARD MONTMARTRE</a>
+            </span>
+            </div>
+        </div>
+    </footer>
+
+
+    <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"
+    ></script>
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>

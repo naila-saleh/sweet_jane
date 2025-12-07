@@ -1,0 +1,51 @@
+@media (max-width: 1199px ) {  /* add padding between h3&p*/
+ .design-description{
+    padding-left: 40px;
+ }
+}
+@media screen and (max-width: 992px) {
+  header .cart_shopping_icon {
+    display: none;
+  }
+}
+@media screen and (max-width: 988px) {
+  .hero h1,
+  .hero h2 {
+    font-size: 50px !important;
+  }
+  .hero .carousel-caption{
+    left: 110px !important;
+}
+  .hero .carousel-caption button {
+    padding: 16px 30px!important;
+    font-size: 13px;
+  }
+}
+@media screen and (max-width:768px) {
+.contant-us{
+  padding-top: 100px;
+}
+.contact-us-background2   img{
+    display: none;
+}
+.contact-us-description{
+    padding: 10px;
+}
+}
+@media screen and (max-width: 766px){
+  .write_us_letter .paris, .write_us_letter .bordeaux{
+    margin-bottom: 40px;
+  }
+  .write_us_letter .city .content{
+    text-align: center !important;
+  }
+}
+@media screen and (max-width: 460px) {
+  .top_header .callUs {
+    padding: 4px !important;
+    letter-spacing: 2x;
+  }
+  .top_header .social {
+    gap: 4px !important;
+  }
+}

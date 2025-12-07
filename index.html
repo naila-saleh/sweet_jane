@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register &#8211; Sweet Jane</title>
+    <!--font awesome cdn-->
+    <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+    />
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+            href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap"
+            rel="stylesheet"
+    />
+    <!--bootstrap-->
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+    />
+    <!--css and responisve files-->
+    <link rel="stylesheet" href="./assets/css/responsive.css" />
+    <link rel="stylesheet" href="./assets/css/main.css" />
+
+    <link rel="icon" href="./assets/images/icon.png" />
+</head>
+<body>
+
+<section class="register_section">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 p-0">
+                <!--صفرنا بادينج عشان الrow بعطي في البوتستراب بادينج تلقائي واحنا ما بدنا اياه-->
+                <div class="cake_img w-100">
+                    <img
+                            src="./assets/images/RegisterPage/cake.webp"
+                            alt="Hand placing a blueberry on a frosted cake topped with blueberries."
+                    />
+                </div>
+            </div>
+            <div class="col-md-6 p-0">
+                <div class="form_div from_div_reg p-5">
+                    <h1 class="fw-light">Let's create<br />your account!</h1>
+                    <form class="pt-5" action="./register.php" method="POST" enctype="multipart/form-data">
+                        <div class="form-floating mb-4">
+                            <input
+                                    type="text"
+                                    class="form-control rounded-0"
+                                    id="floatingInput"
+                                    name="userName"
+                                    placeholder=""
+                            />
+                            <label for="floatingInput">Name</label>
+                        </div>
+                        <div class="form-floating mb-4">
+                            <input
+                                    type="email"
+                                    class="form-control rounded-0"
+                                    id="floatingEmail"
+                                    name="email"
+                                    placeholder=""
+                                    required
+                            />
+                            <label for="floatingEmail">Email</label>
+                        </div>
+                        <div class="parentPass d-flex justify-content-between">
+                            <div class="form-floating">
+                                <input
+                                        size="25"
+                                        type="password"
+                                        class="form-control rounded-0"
+                                        id="floatingPass"
+                                        name="password"
+                                        placeholder=""
+                                />
+                                <label for="floatingPass">Password</label>
+                            </div>
+                            <div class="form-floating">
+                                <input
+                                        size="25"
+                                        type="password"
+                                        class="form-control rounded-0"
+                                        id="floatingConfirmPass"
+                                        name="ConfirmPassword"
+                                        placeholder=""
+                                />
+                                <label for="floatingConfirmPass">Confirm Password</label>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <label for="profilePhoto" class="form-label profile_photo_label"
+                            >Profile photo</label
+                            >
+                            <input
+                                    type="file"
+                                    class="form-control rounded-0"
+                                    id="profilePhoto"
+                                    name="photo"
+                                    accept="image/png, image/jpeg"
+                                    required
+                            />
+                        </div>
+                        <button type="submit" class="btn rounded-0 px-5 py-2 mt-5">
+                            Sign up
+                        </button>
+                    </form>
+                    <span class="spanRegister"
+                    >Already member?
+                <a href="./login.html" class="text-decoration-none"
+                >Log in</a
+                ></span
+                    >
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+></script>
+<script src="./assets/js/main.js"></script>
+</body>
+</html>

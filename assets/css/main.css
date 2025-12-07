@@ -1,0 +1,464 @@
+*{
+    box-sizing: border-box;
+}
+html{
+    --primaryColor: #c5a645;
+    --secondaryColor:#505050;
+    --mainFont:"Poiret One", sans-serif;
+}
+body.home{
+    background-color: #000;
+}
+.text_primaryColor{
+    color: var(--primaryColor) !important;
+}
+/*pointer للايكونز*/
+.social{
+    cursor: pointer;
+}
+/*Top header*/
+.top_header button{
+    background-color: var(--primaryColor);
+    color: #fff;
+    transition: all .3s;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+.top_header button:hover{
+    background-color: #fff;
+}
+.top_header button:hover a{
+    color: var(--primaryColor) !important;
+}
+.top_header button:hover a
+.top_header .social{
+    width: fit-content;
+}
+.top_header .social i,
+header .cart_shopping_icon i,
+footer .social i:hover
+{
+    transition: color .3s;
+}
+.top_header .social i:hover,
+header .cart_shopping_icon i:hover,
+footer .social i:hover
+{
+    color: #fff !important;
+}
+
+/*header*/
+header{
+    font-family: "League Spartan", sans-serif;
+}
+header .navbar{
+    letter-spacing: 3px;
+}
+header img{
+    width: 100px;
+}
+header .cart_shopping_icon{
+    cursor: pointer;
+}
+header .cart_shopping_icon::after{
+    content: "0";
+    font-size: 10px;
+    position: absolute;
+    top: -7px;
+    right: -8px;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background-color: var(--primaryColor);
+    color: #fff;
+    text-align: center;
+    padding-left: 2px;
+    padding-top: 1px;
+}
+
+
+/*hero section*/
+
+/*اعدادات لتعديل شكل ظهور صورةالhero*/
+.hero img{
+    height: 600px;
+    width: 90%;
+}
+.hero h1, .hero h2{
+    font-family: var(--mainFont);
+    font-size: 70px;
+}
+.hero .carousel-caption{
+    width: fit-content;
+    left: 181px;
+    bottom: 113px;
+}
+.hero .carousel-caption button{
+    background-color: var(--primaryColor);
+    font-size: 13px;
+    letter-spacing: 3px;
+    transition: all .3s;
+}
+.hero .carousel-caption button:hover{
+    background-color: #fff;
+    color: var(--primaryColor) !important;
+}
+/*عشان عنوان الهيرو يدخل من اليسار*/
+.slide_in_from_left {
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slide_in_from_left 1s ease-out forwards;
+}
+@keyframes slide_in_from_left {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+/*عشان البوتون في الهيرو تدخل من اليمين*/
+.slide_in_from_right {
+  opacity: 0;
+  transform: translateX(50px);
+  animation: slide_in_from_right 1s ease-out forwards;
+}
+@keyframes slide_in_from_right {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+/*section*/
+.about-Design{
+    font-family: var(--mainFont);
+    padding-top: 100px;
+    padding-bottom: 70px;
+}
+.about-Design h3{
+    font-size: 50px;
+    color: var(--primaryColor);
+}
+.about-Design p{
+    color: #ffff;
+    font-size: 18px;
+}
+/*end section3 */
+
+/*section 4*/
+.product-cards h5{
+ color: var(--primaryColor);
+ font-family: var(--mainFont);
+
+}
+/*end section 4*/
+
+/*section 5*/
+.follow-us-sec h3{
+    color: var(--primaryColor);
+    font-family: var(--mainFont);
+}
+.follow-us-sec span,
+.follow-us-sec a{
+    color: #d4d4d4;
+}
+.follow-us-sec .working-hours ,.locations{ /*رسم البوردر في الجدول كله*/
+    border:solid 1px var(--primaryColor);
+}
+/*end section 5*/
+
+/*footer*/
+footer img{
+    width: 190px;
+}
+footer .footer_content{
+    color: #d4d4d4;
+    font-size: 11px;
+    line-height: 23px;
+    letter-spacing: 0.2em;
+}
+footer .footer_content .inner_span
+{
+    color: #777;
+}
+footer .footer_content a{
+    color: #d4d4d4;
+}
+
+
+/*Contact us page*/
+/*write_us_letter section*/
+.contact header a{
+    font-size: 14px;
+    font-weight: 300 !important;
+    opacity: .95;
+}
+header .cart_shopping_icon::after{
+    color: #000;
+}
+.write_us_letter{
+    padding-top: 130px;
+}
+.write_us_letter h1{
+    font-family: var(--mainFont);
+    color: var(--secondaryColor);
+    font-size: 50px;
+    line-height: 34px;
+}
+.write_us_letter p{
+    font-size: 18px;
+    color: #777;
+    line-height: 24px;
+    letter-spacing: .32px;
+}
+.write_us_letter h2{
+    font-family: var(--mainFont);
+    color: var(--secondaryColor);
+}
+.write_us_letter span,
+.write_us_letter a{
+    color: #777;
+}
+.write_us_letter a:hover{
+    color: var(--primaryColor);
+}
+.write_us_letter form .form-control{
+    border: 1px solid #0000007c !important;
+}
+.write_us_letter .form-control:focus {
+    border-color: var(--primaryColor);
+    box-shadow: 0 0 0 2px var(--primaryColor);
+}
+.write_us_letter form button{
+    background-color: var(--primaryColor);
+    transition: all .3s;
+}
+.write_us_letter form button:hover{
+    opacity: 1 !important;
+    background-color: var(--primaryColor);
+}
+.write_us_letter form label {
+    font-size: 12px !important;
+}
+.contact footer .social i:hover
+{
+    color: #000 !important;
+}
+.contact footer .footer_content,
+.contact footer .footer_content a
+{
+    color: #b0a8a8;
+}
+/*end of write_us_letter section*/
+/*end of Contact us page*/
+
+
+
+
+/*strat of register page*/
+header.register_header a{
+    font-size: 14px;
+    font-weight: 300 !important;
+    opacity: .95;
+}
+.contact-us-background2 img {
+    max-width: 100%;
+}
+.contact-us-description {
+    background-image: url(../images/RegisterPage/background1.jpg);
+    height: 100%;
+}
+
+.contact-us-description h3 {
+    font-size: 50px;
+    font-weight: 100;
+    Color: #505050;
+    font-family: var(--mainFont);
+}
+
+.contact-us-description p {
+    font-weight: 100;
+}
+.desert-bg {
+    overflow: hidden;
+    /*لحذف الجزء خارج الشاشة*/
+}
+
+.dessert-info {
+    right: 250px;
+    top: 270px;
+    font-family: var(--mainFont);
+
+
+}
+
+.dessert-info h3 {
+    font-size: 50px;
+    font-weight: 100;
+    Color: #505050;
+    font-family: var(--mainFont)
+}
+
+.dessert-info p {
+    font-family: var(--mainFont);
+    width: 380px;
+    color: var(--subColor);
+}
+
+.bicycle-img {
+    top: 25px;
+    right: 380px;
+}
+
+.ice-img {
+    top: 30px;
+    padding-left: 15px;
+
+}
+@media screen and (max-width:1278px) {
+    .dessert-info {
+        right: -211px;
+        top: 270px;
+    }
+
+    .bicycle-img {
+        top: 25px;
+        right: -100px;
+    }
+}
+
+
+@media screen and (max-width:1374px) {
+    .ice-img {
+        display: none;
+    }
+
+    .dessert-info {
+        right: 50%;
+        top: 270px;
+    }
+
+    .bicycle-img {
+        top: 25px;
+        right: 350px;
+    }
+}
+
+@media screen and (max-width:845px) {
+    .bicycle-img {
+        left: 20px;
+    }
+
+    .dessert-info {
+        right: 40px;
+    }
+}
+
+@media screen and (max-width:671px) {
+    .bicycle-img {
+        display: none;
+    }
+
+    .dessert-info {
+
+        right: 40px;
+
+    }
+}
+@media screen and (max-width:500px){
+    .dessert-info {
+        left: 58px;
+    }
+}
+@media screen and (max-width:443px){
+    .desert-bg{
+        display: none;
+    }
+    .dessert-info{
+        position: static !important;
+        text-align: center;
+    }
+    .dessert-info h3{
+        font-size: 30px;
+    }
+    .dessert-info p{
+        font-size: 20px;
+        margin: auto;
+    }
+}
+.register_section .row{
+    box-shadow: 0 0 39px 10px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+}
+.register_section h1{
+    font-family: var(--mainFont);
+    color: var(--secondaryColor);
+    font-size: 50px;
+    line-height: 34px;
+}
+.register_section{
+    padding-top: 200px;
+    padding-bottom: 150px;
+}
+.register_section .cake_img{
+    height: 100% ;
+    border-top: 20px solid var(--primaryColor) !important;
+    background-color: var(--primaryColor);
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+.register_section img{
+    width: 100%;
+    height: 100% ;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+.register_section .form_div{
+    border-bottom: 20px solid var(--primaryColor) !important;
+    border-bottom-right-radius: 20px;
+    padding-top: 100px !important;
+}
+.register_section .from_div_reg{
+    padding-top: 60px !important;
+}
+.register_section .form-control {
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+.register_section .profile_photo_label{
+    font-family: "League Spartan", sans-serif;
+    font-weight: 100 !important;
+    color: #505050;
+    font-size: 15px
+}
+.register_section form button{
+    background-color: var(--primaryColor);
+}
+.register_section span{
+    font-family: var(--mainFont);
+    color: var(--secondaryColor);
+    font-size: 20px;
+    line-height: 34px;
+    display: block;
+    margin-top: 190px;
+}
+.register_section .spanRegister{
+    margin-top: 70px;
+}
+.register_section form button{
+    font-family: var(--mainFont);
+    font-weight: 700;
+    color: var(--secondaryColor);
+    background-color: var(--primaryColor) !important;
+    transition: opacity .3s;
+}
+.register_section form button:hover{
+    opacity: .75;
+}
+.register_section span a{
+    color: var(--secondaryColor);
+    transition: color .3s;
+}
+.register_section span a:hover{
+    color: var(--primaryColor);
+}
+
+/*end of register page*/
