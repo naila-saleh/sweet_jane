@@ -60,7 +60,7 @@ $users = $stmt->fetchAll();
                 <th scope="row"><?= $u['id'] ?></th>
                 <td>
                     <?php if ($u['photo_path']): ?>
-                        <img src="<?= htmlspecialchars($u['photo_path']) ?>" alt="photo" width="50">
+                        <img src="<?= htmlspecialchars($u['photo_path']) ?>" alt="photo" width="100" class="rounded">
                     <?php endif; ?>
                 </td>
                 <td><?= htmlspecialchars($u['name']) ?></td>
@@ -75,7 +75,6 @@ $users = $stmt->fetchAll();
         </tbody>
     </table>
 </div>
-
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
